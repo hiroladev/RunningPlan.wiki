@@ -29,7 +29,11 @@ Möglicherweise wurde die App während der Aufzeichnung im Hintergrund vom Syste
 Überprüfen Sie unter Android 9+ auch, dass die Anwendung nicht im Hintergrund beschränkt ist und vergewissern Sie sich, dass die Hintergrundaktivität zulässig ist.\
 Leider setzt jeder Hersteller die Einstellungen anders, um die Hintergrund-Apps zu verwalten.
 
-<img src="https://user-images.githubusercontent.com/48058062/161389543-f9583369-c3c6-492a-8d4d-e95a7ce75e70.png" width="270" height="585"/>
+Hier sind ein paar Beispiele.
+
+|                                                                **Standort: Immer zulassen & Genauen Standort nutzen.**                                                                 | **Genauen Standort nutzen.** |                                                              **Keine Energie-Sparmaßnahmen**                                                              |
+|:-------------------------------------------------------------------------------------------------------------------------------------------:| :---: |:-------------------------------------------------------------------------------------------------------------------------------------------:|
+| <img src="https://user-images.githubusercontent.com/48058062/161389543-f9583369-c3c6-492a-8d4d-e95a7ce75e70.png" width="270" height="585"/> | <img src="https://user-images.githubusercontent.com/48058062/161390504-6ae7b43b-4d6a-4135-bb69-6a6538be6744.png" width="360" height="585"/> | <img src="https://user-images.githubusercontent.com/48058062/161390880-eee4c135-4751-49ad-a310-9898cd1c100e.jpg" width="360" height="585"/> |
 
 ## Die angezeigten Daten für Geschwindigkeit und Strecke sind nicht richtig.
 
