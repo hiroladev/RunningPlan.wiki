@@ -28,7 +28,7 @@ The app also requires the appropriate permissions for this. If you would like to
 
 The app may have been closed by the system during the background recording. To avoid it, as first step, go to the Android settings and turn off all battery monitoring and optimizations for the app.
 
-On Android 9+ check also that the application is NOT background restricted and verify that the background activity is allowed.
+On Android 9+ check also that the application is not background restricted and verify that the background activity is allowed.
 Unfortunately every manufacturer implements in a different way the settings to keep safe the background apps. 
 
 ## What personal information is collected and processed?
