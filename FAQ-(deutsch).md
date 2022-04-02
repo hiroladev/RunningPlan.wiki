@@ -2,7 +2,8 @@
 
 Auf Grundlage der von Herrn Christian Zangl entwickelten Laufplänen können Lauf-Anfänger und Hobby-Läufer ihre Lauftrainings mit Unterstützung eines Smartphones durchführen.
 
-Die von Herrn Zangl angebotenen Laufpläne wurden von mir in ein zur Nutzung in der App erforderliches Format gebracht und können dort genutzt werden.\
+Die von Herrn Zangl angebotenen Laufpläne wurden von mir in ein zur Nutzung in der App erforderliches Format gebracht und können dort genutzt werden.
+
 Die Vorlagen können angepasst oder eigene Pläne angelegt werden.
 
 ## Was kann die App "Laufplan" nicht?
