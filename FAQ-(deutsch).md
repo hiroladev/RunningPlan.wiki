@@ -29,6 +29,15 @@ Möglicherweise wurde die App während der Aufzeichnung im Hintergrund vom Syste
 Überprüfen Sie unter Android 9+ auch, dass die Anwendung nicht im Hintergrund beschränkt ist und vergewissern Sie sich, dass die Hintergrundaktivität zulässig ist.\
 Leider setzt jeder Hersteller die Einstellungen anders, um die Hintergrund-Apps zu verwalten.
 
+<img src="https://user-images.githubusercontent.com/48058062/161389543-f9583369-c3c6-492a-8d4d-e95a7ce75e70.png" width="270" height="585"/>
+
+## Die angezeigten Daten für Geschwindigkeit und Strecke sind nicht richtig.
+
+Die Erfassung der Standort erfolgt per GPS und ist nicht immer 100% korrekt. Auch die Art und Weise der Übermittlung an die App, vor allem im Hintergrund, haben darauf Einfluss.\
+Der Focus der App liegt auch nicht auf einer besonders genauen Aufnahme von Strecken.
+
+Wichtig ist jedoch auch, für die App die **höchste Genauigkeit** zuzulassen. Siehe den Screenshots im Punkt vorher.
+
 ## Welche persönlichen Informationen werden erfasst und verarbeitet?
 
 In der App können persönliche Daten eingetragen werden. Diese werden nur in der App genutzt und nicht übermittelt. Alle Angaben sind freiwillig.
