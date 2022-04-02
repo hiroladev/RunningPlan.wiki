@@ -5,10 +5,13 @@ https://www.gnu.org/licenses/agpl-3.0.de.html
 There is no guarantee for damage of any kind that may result from use.\
 Especially for damage to health due to use in sporting activities.
 
-**This app uses the following third party libraries and materials:**
+**This app uses the following (third party) libraries and materials:**
 
 * Running plans from Lauftipps - The big running portal\
 https://lauftipps.ch
+
+* sports-library - A library for sporty activities Java and Android apps.\
+https://github.com/hiroladev/sports-library
 
 * Nitrite Database - Java embedded nosql document store\
 https://github.com/nitrite/nitrite-java/blob/develop/LICENSE.md
