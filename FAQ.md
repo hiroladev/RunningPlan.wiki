@@ -31,7 +31,11 @@ The app may have been closed by the system during the background recording. To a
 On Android 9+ check also that the application is not background restricted and verify that the background activity is allowed.
 Unfortunately every manufacturer implements in a different way the settings to keep safe the background apps. 
 
-<img src="https://user-images.githubusercontent.com/48058062/161389543-f9583369-c3c6-492a-8d4d-e95a7ce75e70.png" width="270" height="585"/>
+Here some examples.
+
+|                                                                **Location: Always allow & Use exact location.**                                                                 | **Use exact location.** |                                                              **Running plans**                                                              |
+|:-------------------------------------------------------------------------------------------------------------------------------------------:| :---: |:-------------------------------------------------------------------------------------------------------------------------------------------:|
+| <img src="https://user-images.githubusercontent.com/48058062/161391047-dcef8a43-c82f-464d-8dd0-54f120edef94.png" width="270" height="585"/> | <img src="https://user-images.githubusercontent.com/48058062/161390937-a10e88c2-97e7-4394-bca7-46f86086d48c.jpg" width="360" height="585"/> | <img src="https://user-images.githubusercontent.com/48058062/161390940-1269d03b-1059-49c9-8b45-f503c413b3ad.jpg" width="360" height="585"/> |
 
 ## The displayed speed and distance data are incorrect.
 
@@ -56,4 +60,4 @@ I will publish further information and material on my website.
 
 ## Links
 GitHub: https://github.com/hiroladev/RunningPlan \
-Further information: https://www.hirola.de/~s/runningplan
+Further information (only in German): https://www.hirola.de/~s/runningplan
