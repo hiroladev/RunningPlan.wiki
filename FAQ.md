@@ -1,3 +1,5 @@
+*Read this in other languages: [Deutsch](https://github.com/hiroladev/RunningPlan/wiki/FAQ-(deutsch))*
+
 ## What can the "RunningPlan" app do?
 
 Based on the [running plans](https://lauftipps.ch/trainingsplaene/alle-trainingsplaene-auf-einen-blick/) developed by Mr. Christian Zangl, beginners and hobby runners can carry out their running training with the support of a smartphone.\
