@@ -7,7 +7,7 @@ Especially for damage to health due to use in sporting activities.
 
 **This app uses the following third party libraries and materials:**
 
-* Laufpläne von Lauftipps - das große Laufportal\
+* Running plans from Lauftipps - The big running portal\
 https://lauftipps.ch
 
 * Nitrite Database - Java embedded nosql document store\
