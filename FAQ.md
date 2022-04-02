@@ -31,6 +31,15 @@ The app may have been closed by the system during the background recording. To a
 On Android 9+ check also that the application is not background restricted and verify that the background activity is allowed.
 Unfortunately every manufacturer implements in a different way the settings to keep safe the background apps. 
 
+<img src="https://user-images.githubusercontent.com/48058062/161389543-f9583369-c3c6-492a-8d4d-e95a7ce75e70.png" width="270" height="585"/>
+
+## The displayed speed and distance data are incorrect.
+
+The location is recorded by GPS and is not always 100% correct. The type of transmission to the app, especially in the background, also has an influence on this.\
+The focus of the app is not on a particularly accurate recording of routes.
+
+However, it is also important to allow the app to be as accurate as possible. See the screenshots in the point before.
+
 ## What personal information is collected and processed?
 
 Personal data can be entered in the app. These are only used in the app and are not transmitted. All information is voluntary.
