@@ -22,7 +22,7 @@ Bei Abschluss eines Laufabschnittes oder eines Trainings können Sie sich per Hi
 Das ist sinnvoll, wenn Sie nicht die ganze Zeit auf das eingeschaltete Display schauen möchten. Hierfür benötigt die App ebenso die entsprechenden Berechtigungen.
 Möchten Sie die Laufstrecke und damit z.B. die Laufgeschwindigkeit wissen, so benötigt die App die Berechtigung zum Nutzen von GPS, auch im Hintergrund.
 
-## Die App stoppt die Aufnahme, wenn sie im Hintergrund ausgeführt wird (der Bildschirm ist gesperrt)
+## Die App stoppt die Aufnahme, wenn sie im Hintergrund ausgeführt wird (der Bildschirm ist gesperrt).
 
 Möglicherweise wurde die App während der Aufzeichnung im Hintergrund vom System geschlossen. Um dies zu vermeiden, gehen Sie als Erstes zu den Android-Einstellungen und deaktivieren Sie alle Batterieüberwachungen und Optimierungen für die App.
 
