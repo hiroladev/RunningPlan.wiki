@@ -1,7 +1,11 @@
-**Diese App ist freie Software, lizenziert nach der AGPL in der Version 3**\
+**This app is free software, licensed according to the AGPL version 3**\
 https://www.gnu.org/licenses/agpl-3.0.de.html
 
-**Diese App nutzt folgende Bibliotheken und Materialien Dritter:**
+**Exclusion of any warranty**\
+There is no guarantee for damage of any kind that may result from use.\
+Especially for damage to health due to use in sporting activities.
+
+**This app uses the following third party libraries and materials:**
 
 * Laufpläne von Lauftipps - das große Laufportal\
 https://lauftipps.ch
